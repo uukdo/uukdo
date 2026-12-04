@@ -4,7 +4,7 @@
   aria-labelledby="title desc">
 
   <title id="title">UUKDO Finder window header with live language battery</title>
-  <desc id="desc">Language usage from 64,338 changed source lines in 159 non-merge commits across 8 repositories during the last 365 days. TypeScript 46.66%, CSS 19.43%, Dart 12.50%, Python 9.85%, Other 11.56%.</desc>
+  <desc id="desc">Language usage from 64,341 changed source lines in 160 non-merge commits across 8 repositories during the last 365 days. TypeScript 46.67%, CSS 19.42%, Dart 12.50%, Python 9.85%, Other 11.56%.</desc>
 
   <style>
     :root {
@@ -142,10 +142,10 @@
 
   <!-- Battery language segments -->
   <g clip-path="url(#toolbar-battery-clip)">
-    <rect x="31.00" y="79.00" width="124.12" height="54" fill="#3178C6" />
-<rect x="155.12" y="79.00" width="51.67" height="54" fill="#663399" />
+    <rect x="31.00" y="79.00" width="124.13" height="54" fill="#3178C6" />
+<rect x="155.13" y="79.00" width="51.67" height="54" fill="#663399" />
 <rect x="206.80" y="79.00" width="33.26" height="54" fill="#00B4AB" />
-<rect x="240.05" y="79.00" width="26.20" height="54" fill="#3572A5" />
+<rect x="240.06" y="79.00" width="26.19" height="54" fill="#3572A5" />
 <rect x="266.25" y="79.00" width="30.75" height="54" fill="#8B949E" />
 
     <rect
@@ -159,9 +159,9 @@
 
   <!-- Language legend -->
   <rect x="365" y="70" width="10" height="10" rx="2" fill="#3178C6" />
-<text class="detail" x="381" y="79">TypeScript 46.66%</text>
+<text class="detail" x="381" y="79">TypeScript 46.67%</text>
 <rect x="580" y="70" width="10" height="10" rx="2" fill="#663399" />
-<text class="detail" x="596" y="79">CSS 19.43%</text>
+<text class="detail" x="596" y="79">CSS 19.42%</text>
 <rect x="365" y="94" width="10" height="10" rx="2" fill="#00B4AB" />
 <text class="detail" x="381" y="103">Dart 12.50%</text>
 <rect x="580" y="94" width="10" height="10" rx="2" fill="#3572A5" />
@@ -174,7 +174,7 @@
     class="meta"
     x="365"
     y="160"
-  >64,338 changed lines · 159 commits · 8 repos · 365d</text>
+  >64,341 changed lines · 160 commits · 8 repos · 365d</text>
 
   <!-- Finder search field -->
   <rect
