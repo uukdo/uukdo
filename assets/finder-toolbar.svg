@@ -4,7 +4,7 @@
   aria-labelledby="title desc">
 
   <title id="title">UUKDO Finder window header with live language battery</title>
-  <desc id="desc">Language usage from 64,341 changed source lines in 160 non-merge commits across 8 repositories during the last 365 days. TypeScript 46.67%, CSS 19.42%, Dart 12.50%, Python 9.85%, Other 11.56%.</desc>
+  <desc id="desc">Language usage from 68,270 changed source lines in 176 non-merge commits across 8 repositories during the last 365 days. TypeScript 49.54%, CSS 18.50%, Dart 11.78%, Python 9.28%, Other 10.89%.</desc>
 
   <style>
     :root {
@@ -142,11 +142,11 @@
 
   <!-- Battery language segments -->
   <g clip-path="url(#toolbar-battery-clip)">
-    <rect x="31.00" y="79.00" width="124.13" height="54" fill="#3178C6" />
-<rect x="155.13" y="79.00" width="51.67" height="54" fill="#663399" />
-<rect x="206.80" y="79.00" width="33.26" height="54" fill="#00B4AB" />
-<rect x="240.06" y="79.00" width="26.19" height="54" fill="#3572A5" />
-<rect x="266.25" y="79.00" width="30.75" height="54" fill="#8B949E" />
+    <rect x="31.00" y="79.00" width="131.78" height="54" fill="#3178C6" />
+<rect x="162.78" y="79.00" width="49.21" height="54" fill="#663399" />
+<rect x="211.99" y="79.00" width="31.34" height="54" fill="#00B4AB" />
+<rect x="243.33" y="79.00" width="24.69" height="54" fill="#3572A5" />
+<rect x="268.02" y="79.00" width="28.98" height="54" fill="#8B949E" />
 
     <rect
       x="31"
@@ -159,22 +159,22 @@
 
   <!-- Language legend -->
   <rect x="365" y="70" width="10" height="10" rx="2" fill="#3178C6" />
-<text class="detail" x="381" y="79">TypeScript 46.67%</text>
+<text class="detail" x="381" y="79">TypeScript 49.54%</text>
 <rect x="580" y="70" width="10" height="10" rx="2" fill="#663399" />
-<text class="detail" x="596" y="79">CSS 19.42%</text>
+<text class="detail" x="596" y="79">CSS 18.50%</text>
 <rect x="365" y="94" width="10" height="10" rx="2" fill="#00B4AB" />
-<text class="detail" x="381" y="103">Dart 12.50%</text>
+<text class="detail" x="381" y="103">Dart 11.78%</text>
 <rect x="580" y="94" width="10" height="10" rx="2" fill="#3572A5" />
-<text class="detail" x="596" y="103">Python 9.85%</text>
+<text class="detail" x="596" y="103">Python 9.28%</text>
 <rect x="365" y="118" width="10" height="10" rx="2" fill="#8B949E" />
-<text class="detail" x="381" y="127">Other 11.56%</text>
+<text class="detail" x="381" y="127">Other 10.89%</text>
 
   <!-- Commit statistics -->
   <text
     class="meta"
     x="365"
     y="160"
-  >64,341 changed lines · 160 commits · 8 repos · 365d</text>
+  >68,270 changed lines · 176 commits · 8 repos · 365d</text>
 
   <!-- Finder search field -->
   <rect
