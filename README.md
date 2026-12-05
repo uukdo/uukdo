@@ -10,9 +10,6 @@
       <small>
         <strong>University of Seoul</strong><br />
         Computer Science<br />
-        Formerly Business Administration
-      </small>
-      <br /><br />
       <img src="https://i.pinimg.com/236x/eb/6f/da/eb6fdaa25503213e3249481f868f021d.jpg" alt="Pingu character" width="110" />
     </td>
     <td width="33.33%" valign="top" align="center">
